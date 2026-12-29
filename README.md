@@ -7,7 +7,7 @@ Fine-tuned `bert-base-uncased` on the `cardiffnlp/tweet_eval` (`sentiment`) data
 - **Weighted F1-Score:** 0.6893
 - **Test Loss:** 0.8997
 - **Runtime:** 9.28s (1,323 samples/sec on T4 GPU)
-- **W&B Run:** [paste your public W&B run link here]
+- **W&B Run:** [https://forge.coreweave.com/wandb/prithvinsp-amrita-vishwa-vidyapeetham/bert-sentiment-mulearn/runs/pnn8ye6r](https://forge.coreweave.com/wandb/prithvinsp-amrita-vishwa-vidyapeetham/bert-sentiment-mulearn/runs/pnn8ye6r)
 
 ### Classification Report
 | Class | Precision | Recall | F1-Score | Support |
